@@ -211,3 +211,6 @@ FPEL Evergreen Energy Private Limited/Parker Hannifin India Pvt Ltd.,Mumbai/1,16
 Daishi Patona Private Limited/ D Mart (Car Port - Zirakpur)/97.20/ 09-02-2023
 
 Daishi Patona Private Limited/ D Mart (Zirakpur DC)/85.09/ 01-04-2022
+_____________________
+
+![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)
