@@ -1,3 +1,5 @@
+![](https://www.ucarbonregistry.io/Registry/Details?id=Q5qGLB%2Fvq3dA%2BXYs2nBf1g%3D%3D)
+
 Welcome to the Project-462 wiki!
 
 36.67 MW solar PV power generation system
